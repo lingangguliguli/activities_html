@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .wheel {
+      width: 200px;
+      height: 200px;
+      border: 4px solid black;
+      border-radius: 50%;
+      position: relative;
+      animation: spin 5s linear infinite;
+    }
+
+    .seat {
+      width: 30px;
+      height: 30px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      margin: -15px;
+    }
+
+    .s1 { transform: rotate(0deg) translate(115px); }
+    .s2 { transform: rotate(90deg) translate(115px); }
+    .s3 { transform: rotate(180deg) translate(115px); }
+    .s4 { transform: rotate(270deg) translate(115px); }
+
+    .seat-box {
+      width: 30px;
+      height: 30px;
+      background: red;
+      animation: ultaspin 5s linear infinite;
+    }
+
+    @keyframes spin {
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes ultaspin {
+      100% { transform: rotate(-360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="wheel">
+    <div class="seat s1"><div class="seat-box"></div></div>
+    <div class="seat s2"><div class="seat-box"></div></div>
+    <div class="seat s3"><div class="seat-box"></div></div>
+    <div class="seat s4"><div class="seat-box"></div></div>
+  </div>
+</body>
+</html>
